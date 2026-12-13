@@ -4,9 +4,13 @@ An Android workspace for the [Value Forge Decky plugin](https://github.com/timek
 Run searches and manage your saved memory groups from your phone while the Decky
 panel stays closed. The Steam Machine performs all memory reads and writes.
 
+## 0.3.3
+
+Use with Value Forge 0.8.1 or newer. An open Save addresses dialog is now tied to its original game and search. A change from another device blocks stale selections. The process list highlights the likely game when available. Install the signed update over your current app to keep pairing.
+
 ## First connection
 
-1. Update Value Forge to **0.7.0 or newer** using https://is.gd/valueforge.
+1. Update Value Forge to **0.8.1 or newer** using https://is.gd/valueforge.
 2. Open the plugin in Decky, enable **Phone companion**, and choose **Pair a phone**.
 3. Install the signed **ValueForgeCompanion.apk** from this repository's Releases.
 4. Keep your phone and Steam Machine on the same home network. Allow Android's
